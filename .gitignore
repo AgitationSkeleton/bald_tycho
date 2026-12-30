@@ -1,0 +1,3 @@
+*.zip
+*.d3dmesh
+__pycache__/
